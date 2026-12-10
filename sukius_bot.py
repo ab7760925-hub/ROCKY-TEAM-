@@ -1254,14 +1254,41 @@ def get_welcome_text(user_id):
 
 👋 Welcome, <b>{esc(username)}</b>! 🤩
 
-⭐ <b>STORE HIGHLIGHTS</b> ⭐
+⭐ ROCKY STORE
 
-🔑 Premium Game Keys
-⚡ Instant Delivery 24/7
-🔒 100% Secure Payment
-💸 Best Prices Guaranteed
-📞 Professional Support
+What can this bot do?
 
+WELCOME TO ROCKY X STORE 😳
+
+Your Premium Digital Store
+
+🛍️ DIGITAL PRODUCTS
+
+⚙️ CONFIG FILES
+
+📂 READY-MADE PROJECTS
+
+💳 SECURE PAYMENTS
+
+🧾 ORDER HISTORY
+
+🎁 DAILY REWARDS
+
+🤝 REFER & EARN
+
+MY OFFICIAL WEBSITE 🕵️
+
+https://t.me/+bKcl7j0MtXIyMDQ1. tech SELLING PROOF &
+
+@Jituconfigs9q
+
+👑 OWNER: @Jituconfigs9q
+
+THANK YOU FOR CHOOSING ROCKY X STORE
+
+= Menu
+
+Message
 ━━━━━━━━━━━━━━━━━━━━━
 👤 ID: <code>{user_id}</code>
 💰 Balance: ₹{balance}
