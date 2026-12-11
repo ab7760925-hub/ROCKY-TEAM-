@@ -1296,112 +1296,51 @@ Message
 
 🚀 <b>Tap Shop Now to Start!</b>"""
 
-def get_main_menu(user_id):
     if is_banned(user_id):
         return InlineKeyboardMarkup()
 
+    def get_main_menu():
     markup = InlineKeyboardMarkup(row_width=2)
-
     markup.add(
         InlineKeyboardButton(
-            '🔑 Shop Key',
-            callback_data='shop_now',
-            style='danger',
+            "🔑 Shop Key", callback_data="shop_key"
         ),
         InlineKeyboardButton(
-            '👤 My Profile',
-            callback_data='profile',
-            style='primary',
+            "💰 Add Balance", callback_data="add_balance"
+        ),
+        InlineKeyboardButton(
+            "👤 My Profile", callback_data="my_profile"
+        ),
+        InlineKeyboardButton(
+            "📜 All History", callback_data="all_history"
+        ),
+        InlineKeyboardButton(
+            "▶️ How To Use", callback_data="how_to_use"
+        ),
+        InlineKeyboardButton(
+            "⚡ Selling Proof", callback_data="selling_proof"
+        ),
+        InlineKeyboardButton(
+            "🎰 Lucky Spin", callback_data="lucky_spin"
+        ),
+        InlineKeyboardButton(
+            "🎁 Referral", callback_data="referral"
+        ),
+        InlineKeyboardButton(
+            "👑 VIP Reseller", callback_data="vip_reseller"
+        ),
+        InlineKeyboardButton(
+            "💬 Support", callback_data="support"
+        ),
+        InlineKeyboardButton(
+            "🏆 Leaderboard", callback_data="leaderboard"
+        ),
+        InlineKeyboardButton(
+            "⚡ Updates", callback_data="updates"
         ),
     )
-    markup.add(
-        InlineKeyboardButton(
-            '💰 Add Balance',
-            callback_data='add_balance',
-            style='success',
-        ),
-        InlineKeyboardButton(
-            '📜 All History',
-            callback_data='history',
-            style='primary',
-        ),
-    )
-    markup.add(
-        InlineKeyboardButton(
-            '▶️ Play Tutorial',
-            callback_data='tutorial',
-            style='danger',
-        ),
-        InlineKeyboardButton(
-            '🤝 Become Reseller',
-            callback_data=(
-                'reseller_info'
-                if not is_reseller(user_id)
-                else 'reseller_panel'
-            ),
-            style='success',
-        ),
-    )
-    markup.add(
-        InlineKeyboardButton(
-            '📸 Selling Proof',
-            callback_data='selling_proof',
-            style='danger',
-        ),
-        InlineKeyboardButton(
-            '📞 Support',
-            callback_data='support',
-            style='success',
-        ),
-    )
-    markup.add(
-        InlineKeyboardButton(
-            '❓ FAQ', callback_data='faq_menu', style='primary'
-        ),
-        InlineKeyboardButton(
-            '🎁 Referral', callback_data='referral', style='success'
-        ),
-    )
-    if not is_reseller(user_id):
-        markup.add(
-            InlineKeyboardButton(
-                '🎮 Lucky Spin',
-                callback_data='lucky_spin',
-                style='success',
-            )
-        )
-    if user_id in get_admin_ids():
-        markup.add(
-            InlineKeyboardButton(
-                '🔧 Admin',
-                callback_data='admin_panel',
-                style='primary',
-            )
-        )
-
     return markup
 
-
-# ============ ADMIN PANEL ============
-def build_admin_markup(buttons, back_callback="admin_panel", back_text="◀️ Back to Admin Panel"):
-    markup = InlineKeyboardMarkup(row_width=2)
-    if len(buttons) % 2 == 1:
-        paired = buttons[:-1]
-        last = buttons[-1]
-        for i in range(0, len(paired), 2):
-            markup.add(
-                InlineKeyboardButton(paired[i][0], callback_data=paired[i][1], style=paired[i][2]),
-                InlineKeyboardButton(paired[i+1][0], callback_data=paired[i+1][1], style=paired[i+1][2])
-            )
-        markup.add(InlineKeyboardButton(last[0], callback_data=last[1], style=last[2]))
-    else:
-        for i in range(0, len(buttons), 2):
-            markup.add(
-                InlineKeyboardButton(buttons[i][0], callback_data=buttons[i][1], style=buttons[i][2]),
-                InlineKeyboardButton(buttons[i+1][0], callback_data=buttons[i+1][1], style=buttons[i+1][2])
-            )
-    markup.add(InlineKeyboardButton(back_text, callback_data=back_callback, style="danger"))
-    return markup
 
 def get_admin_panel(user_id):
     if user_id == ADMIN_USER_ID:
