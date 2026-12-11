@@ -28,7 +28,7 @@ import html  # BUG #17, #18 FIX: HTML escape
 # ============ CONFIG ============
 BOT_TOKEN = "9012346184:AAErKOT3Qp84dxLy1Yi4MkNFhv84VMY1syI"  # Apna bot token yaha daalo (@BotFather se lo)
 ADMIN_USER_ID = 7696454287  #Yaha Admin apna user id daalega (@userinfobot se lo)
-SUCCESS_IMG = "AgACAgUAAxkBAAExFqxrG7hEHlDe4ftJDEwZGBIzTFMfgQAC5BhrG5xK2VQDQD1wURQuwQEAAwIAA3kAAz0E" # @RawDataBot ko image bhejo, file_id copy karo
+SUCCESS_IMG = "9012346184:AAG7wNQGLyxgMAMuIxA6JX7uQGI_RiaP8-k" # @RawDataBot ko image bhejo, file_id copy karo
 FAMPAY_UPI_ID = "7864962434@axl" #Apna famPay upi id yaha daalo
 DB_PATH = "your_database.db" #Database file ka naam (change kar sakte ho)
 BACKUP_DIR = "backups"
