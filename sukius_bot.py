@@ -2879,8 +2879,8 @@ def show_admin_user_growth(call):
 def show_admin_revenue_report(call):
     show_admin_dashboard(call)
     
-    def show_manage_products(call):
-        text = """📦 <b>MANAGE PRODUCTS</b
+  def show_manage_products(call):
+      text = """📦 <b>MANAGE PRODUCTS</b
 ━━━━━━━━━━━━━━━
 
 🔑 Apne products ko category ke hisaab se manage karo!
