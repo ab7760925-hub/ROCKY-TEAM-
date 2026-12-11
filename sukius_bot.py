@@ -2880,7 +2880,8 @@ def show_admin_revenue_report(call):
     show_admin_dashboard(call)
     
   def show_manage_products(call):
-      text = """📦 <b>MANAGE PRODUCTS</b
+  
+        text = """📦 <b>MANAGE PRODUCTS</b
 ━━━━━━━━━━━━━━━
 
 🔑 Apne products ko category ke hisaab se manage karo!
