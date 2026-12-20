@@ -26,7 +26,7 @@ import html  # BUG #17, #18 FIX: HTML escape
 # BUG #15 FIX: uuid import removed (unused)
 
 # ============ CONFIG ============
-BOT_TOKEN = "9012346184:AAG7wNQGLyxgMAMuIxA6JX7uQGI_RiaP8-k"  # Apna bot token yaha daalo (@BotFather se lo)
+BOT_TOKEN = "9130054041:AAGlG3Txg-3rYd13DUKazZbp_---7AUdiPk"  # Apna bot token yaha daalo (@BotFather se lo)
 ADMIN_USER_ID = 7696454287  #Yaha Admin apna user id daalega (@userinfobot se lo)
 SUCCESS_IMG = "9012346184:AAG7wNQGLyxgMAMuIxA6JX7uQGI_RiaP8-k" # @RawDataBot ko image bhejo, file_id copy karo
 FAMPAY_UPI_ID = "7864962434@axl" #Apna famPay upi id yaha daalo
